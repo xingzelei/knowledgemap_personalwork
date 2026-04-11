@@ -1,0 +1,10 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install NLP dependencies",
+			"type": "shell",
+			"command": "pip install spacy networkx pyvis && python -m spacy download zh_core_web_sm"
+		}
+	]
+}
